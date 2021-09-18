@@ -66,7 +66,7 @@ CHIP Mux {
     Or(a=sel1, b=sel2, out=out);
 }
 ```
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fnand2tetris-hdl.github.io%2F&psig=AOvVaw3SJ_v-m6AmOxeB1C0hbpIC&ust=1632024021049000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMCWt7TRh_MCFQAAAAAdAAAAABAk)
+![](https://nand2tetris-hdl.github.io/img/mux.png)
 # DMUX Gate 
 ```
 CHIP DMux {
@@ -80,4 +80,4 @@ CHIP DMux {
     And(a=in, b=sel, out=b);
 }
 ```
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fnand2tetris-hdl.github.io%2F&psig=AOvVaw3SJ_v-m6AmOxeB1C0hbpIC&ust=1632024021049000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMCWt7TRh_MCFQAAAAAdAAAAABAo)
+![](https://nand2tetris-hdl.github.io/img/dmux.png)
