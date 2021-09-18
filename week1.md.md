@@ -9,6 +9,7 @@ CHIP Not {
     Nand(a=in, b=in, out=out);
 }
 ```
+![](https://github.com/feliciachou/co110a/blob/master/pictures/NOT%20Gate.png)
 # AND Gate 
 ```
 CHIP And {
@@ -21,6 +22,7 @@ CHIP And {
     Not(in=ab, out=out);
 }
 ```
+![](https://github.com/feliciachou/co110a/blob/master/pictures/AND%20gate.png)
 # OR Gate 
 ```
 CHIP Or {
@@ -35,6 +37,7 @@ CHIP Or {
     
 }
 ```
+![](https://github.com/feliciachou/co110a/blob/master/pictures/OR%20Gate.png)
 # XOR Gate 
 ```
 CHIP Xor {
@@ -48,6 +51,7 @@ CHIP Xor {
     And(a=oab, b=nab, out=out);
 }
 ```
+![](https://github.com/feliciachou/co110a/blob/master/pictures/XOR%20Gate.png)
 # MUX Gate 
 ```
 CHIP Mux {
@@ -62,6 +66,7 @@ CHIP Mux {
     Or(a=sel1, b=sel2, out=out);
 }
 ```
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fnand2tetris-hdl.github.io%2F&psig=AOvVaw3SJ_v-m6AmOxeB1C0hbpIC&ust=1632024021049000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMCWt7TRh_MCFQAAAAAdAAAAABAk)
 # DMUX Gate 
 ```
 CHIP DMux {
@@ -75,3 +80,4 @@ CHIP DMux {
     And(a=in, b=sel, out=b);
 }
 ```
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fnand2tetris-hdl.github.io%2F&psig=AOvVaw3SJ_v-m6AmOxeB1C0hbpIC&ust=1632024021049000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMCWt7TRh_MCFQAAAAAdAAAAABAo)
