@@ -9,3 +9,69 @@ CHIP Not {
     Nand(a=in, b=in, out=out);
 }
 ```
+# AND Gate 
+```
+CHIP And {
+    IN a, b;
+    OUT out;
+
+    PARTS:
+    // Put your code here:
+    Nand(a=a, b=b, out=ab);
+    Not(in=ab, out=out);
+}
+```
+# OR Gate 
+```
+CHIP Or {
+    IN a, b;
+    OUT out;
+
+    PARTS:
+    // Put your code here:
+    Not(in=a, out=na);
+    Not(in=b, out=nb);
+    Nand(a=na, b=nb, out=out);
+    
+}
+```
+# XOR Gate 
+```
+CHIP Xor {
+    IN a, b;
+    OUT out;
+
+    PARTS:
+    // Put your code here:
+    Or(a=a, b=b, out=oab);
+    Nand(a=a, b=b, out=nab);
+    And(a=oab, b=nab, out=out);
+}
+```
+# MUX Gate 
+```
+CHIP Mux {
+    IN a, b, sel;
+    OUT out;
+
+    PARTS:
+    // Put your code here:
+    Not(in=sel, out=nsel);
+    And(a=a, b=n.sel, out=sel1);
+    And(a=b, b=sel, out=sel2);
+    Or(a=sel1, b=sel2, out=out);
+}
+```
+# DMUX Gate 
+```
+CHIP DMux {
+    IN in, sel;
+    OUT a, b;
+
+    PARTS:
+    // Put your code here:
+    Not(in=sel, out=nsel);
+    And(a=in, b=nsel, out=a);
+    And(a=in, b=sel, out=b);
+}
+```
