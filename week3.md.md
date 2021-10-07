@@ -1,16 +1,88 @@
 # HALF ADDER
 ```
+CHIP HalfAdder {
+    IN a, b;    // 1-bit inputs
+    OUT sum,    // Right bit of a + b 
+        carry;  // Left bit of a + b
+
+    PARTS:
+    // Put you code here:
+    And(a=a, b=b, out=carry);
+    Xor(a=a, b=b, out=sum);
+}
+
 ```
-![](data:image/png;base64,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)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Half_Adder.svg/1200px-Half_Adder.svg.png)
 # FULL ADDER
 ```
+CHIP FullAdder {
+    IN a, b, c;  // 1-bit inputs
+    OUT sum,     // Right bit of a + b + c
+        carry;   // Left bit of a + b + c
+
+    PARTS:
+    // Put you code here:
+    And(a=a, b=b, out=ab);
+    And(a=a, b=c, out=ac);
+    And(a=b, b=c, out=bc);
+    Or(a=ab, b=ac, out=out1);
+    Or(a=out1, b=bc, out=carry);
+    Xor(a=a, b=b, out=xab);
+    Xor(a=xab, b=c, out=sum);  
+}
 ```
 ![](http://www.electrically4u.com/wp-content/uploads/2020/07/image-11.png)
 # ADD16
 ```
+CHIP Add16 {
+    IN a[16], b[16];
+    OUT out[16];
+
+    PARTS:
+   // Put you code here:
+   FullAdder(a=a[0], b=b[0], c=false, carry=c0, sum=out[0]);
+   FullAdder(a=a[1], b=b[1], c=c0, carry=c1, sum=out[1]);
+   FullAdder(a=a[2], b=b[2], c=c1, carry=c2, sum=out[2]);
+   FullAdder(a=a[3], b=b[3], c=c2, carry=c3, sum=out[3]);
+   FullAdder(a=a[4], b=b[4], c=c3, carry=c4, sum=out[4]);
+   FullAdder(a=a[5], b=b[5], c=c4, carry=c5, sum=out[5]);
+   FullAdder(a=a[6], b=b[6], c=c5, carry=c6, sum=out[6]);
+   FullAdder(a=a[7], b=b[7], c=c6, carry=c7, sum=out[7]);
+   FullAdder(a=a[8], b=b[8], c=c7, carry=c8, sum=out[8]);
+   FullAdder(a=a[9], b=b[9], c=c8, carry=c9, sum=out[9]);
+   FullAdder(a=a[10], b=b[10], c=c9, carry=c10, sum=out[10]);
+   FullAdder(a=a[11], b=b[11], c=c10, carry=c11, sum=out[11]);
+   FullAdder(a=a[12], b=b[12], c=c11, carry=c12, sum=out[12]);
+   FullAdder(a=a[13], b=b[13], c=c12, carry=c13, sum=out[13]);
+   FullAdder(a=a[14], b=b[14], c=c13, carry=c14, sum=out[14]);
+   FullAdder(a=a[15], b=b[15], c=c14, carry=c15, sum=out[15]);
+}
 ```
 ![](https://tomorrow0w0.gitbooks.io/nand2tetris-homework/content/assets/Add16.png)
 # INC16
 ```
+CHIP Inc16 {
+    IN in[16];
+    OUT out[16];
+
+    PARTS:
+   // Put you code here:
+   HalfAdder(a=in[0], b=true, carry=c1 ,sum=out[0]);
+   HalfAdder(a=in[1], b=c1, carry=c2 ,sum=out[1]);
+   HalfAdder(a=in[2], b=c2, carry=c3 ,sum=out[2]);
+   HalfAdder(a=in[3], b=c3, carry=c4 ,sum=out[3]);
+   HalfAdder(a=in[4], b=c4, carry=c5 ,sum=out[4]);
+   HalfAdder(a=in[5], b=c5, carry=c6 ,sum=out[5]);
+   HalfAdder(a=in[6], b=c6, carry=c7 ,sum=out[6]);
+   HalfAdder(a=in[7], b=c7, carry=c8 ,sum=out[7]);
+   HalfAdder(a=in[8], b=c8, carry=c9 ,sum=out[8]);
+   HalfAdder(a=in[9], b=c9, carry=c10 ,sum=out[9]);
+   HalfAdder(a=in[10], b=c10, carry=c11 ,sum=out[10]);
+   HalfAdder(a=in[11], b=c11, carry=c12 ,sum=out[11]);
+   HalfAdder(a=in[12], b=c12, carry=c13 ,sum=out[12]);
+   HalfAdder(a=in[13], b=c13, carry=c14 ,sum=out[13]);
+   HalfAdder(a=in[14], b=c14, carry=c15 ,sum=out[14]);
+   HalfAdder(a=in[15], b=c15, sum=out[15]);
+}
 ```
 ![](https://tomorrow0w0.gitbooks.io/nand2tetris-homework/content/assets/inc16.jpg)
