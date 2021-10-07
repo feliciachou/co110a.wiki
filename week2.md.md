@@ -138,6 +138,7 @@ CHIP Mux4Way16 {
     
 }
 ```
+![](https://nand2tetris-hdl.github.io/img/mux4.png)
 # MUX8WAY16 Gate 
 ```
 CHIP Mux8Way16 {
@@ -157,6 +158,7 @@ CHIP Mux8Way16 {
     Mux16(a=outa, b=outb, sel=sel[2], out=out);
 }
 ```
+
 # DMUX4WAY Gate 
 ```
 CHIP DMux4Way {
@@ -171,6 +173,7 @@ CHIP DMux4Way {
    
 }
 ```
+![](https://nand2tetris-hdl.github.io/img/dmux4.png)
 # DMUX8WAY Gate 
 ```
 CHIP DMux8Way {
@@ -189,3 +192,5 @@ CHIP DMux8Way {
 }
 
 ```
+![](https://nand2tetris-hdl.github.io/img/dmux8.png)
+
