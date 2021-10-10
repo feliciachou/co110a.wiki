@@ -41,3 +41,4 @@ CHIP ALU {
     Not(in=or3out, out=zr);
 }
 ```
+![](https://github.com/feliciachou/co110a/blob/master/pictures/84782.jpg)
