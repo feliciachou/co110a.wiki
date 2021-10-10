@@ -41,4 +41,3 @@ CHIP ALU {
     Not(in=or3out, out=zr);
 }
 ```
-![](file:///C:/Users/HP/Downloads/85035.jpg)
