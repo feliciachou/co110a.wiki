@@ -193,5 +193,5 @@ CHIP DMux8Way {
 
 ```
 ![](https://nand2tetris-hdl.github.io/img/dmux8.png)
-![](https://github.com/feliciachou/co110a/blob/master/pictures/84783.jpg)
-![](https://github.com/feliciachou/co110a/blob/master/pictures/84782.jpg)
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Not(x%20or%20y).jpg)
+![](https://github.com/feliciachou/co110a/blob/master/pictures/7SegmentDisplay.jpg)
