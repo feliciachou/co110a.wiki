@@ -50,17 +50,16 @@ CHIP RAM8 {
 
     PARTS:
     // Put your code here:
-    
-    DMux8Way(in=load, sel=address, a=aload,b=bload,c=cload,d=dload,e=eload,f=fload,g=gload,h=hload);
-    Register(in=in, load=aload, out=aout);
-    Register(in=in, load=bload, out=bout);
-    Register(in=in, load=cload, out=cout);
-    Register(in=in, load=dload, out=dout);
-    Register(in=in, load=eload, out=eout);
-    Register(in=in, load=fload, out=fout);
-    Register(in=in, load=gload, out=gout);
-    Register(in=in, load=hload, out=hout);
-    Mux8Way16(a=aout, b=bout, c=cout, d=dout, e=eout, f=fout, g=gout, h=hout, sel=address, out=out);
+    DMux8Way(in=load, sel=address, a=a,b=b,c=c,d=d,e=e,f=f,g=g,h=h);
+    Register(in=in, load=a, out=aout);
+    Register(in=in, load=b, out=bout);
+    Register(in=in, load=c, out=cout);
+    Register(in=in, load=d, out=dout);
+    Register(in=in, load=e, out=eout);
+    Register(in=in, load=f, out=fout);
+    Register(in=in, load=g, out=gout);
+    Register(in=in, load=h, out=hout);
+    Mux8Way16(a=a1, b=b1, c=c1, d=d1, e=e1, f=f1, g=g1, h=h1, sel=address, out=out);
 }
 ```
 ![](https://nand2tetris-hdl.github.io/img/ram8.png)
