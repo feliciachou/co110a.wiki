@@ -30,3 +30,4 @@
 	0;JMP //repeat the loop
 ```
 
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202021-12-30%20211620.png)
