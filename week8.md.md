@@ -32,7 +32,7 @@
     Not(in=PCload,out=PCinc);
     PC(in=Aout,inc=PCinc,load=PCload,reset=reset,out[0..14]=pc);
 ```
+![](https://media.cheggcdn.com/media%2F224%2F224154c9-45b7-4a5f-bad4-e16a38b39228%2FphptGO6GE.png)
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.chegg.com%2Fhomework-help%2Fquestions-and-answers%2Fhi-someone-explain-cpu-hdl-lines-comments-ones-understand-others-looked-internet-don-t-und-q36923845&psig=AOvVaw1x745WK1ln4Bj9r7lRnNb9&ust=1640960565538000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKDGpc_ci_UCFQAAAAAdAAAAABA4)
 source code :
 [CPU](https://youtu.be/qqPlV6bbUBM)
