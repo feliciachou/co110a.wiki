@@ -16,7 +16,7 @@ ROM32K(address=pc, out=instruction);
 CPU(inM=memOut, instruction=instruction, reset=reset, outM=outM, writeM=writeM, addressM=addressM, pc=pc);
 Memory(in=outM, load=writeM, address=addressM, out=memOut);
 ```
-![](https://zhangruochi.com/Computer-Architecture/2019/06/03/12.png)
+![](https://zhangruochi.com/Computer-Architecture/2019/06/03/9.png)
 source code:
 [Memory](https://github.com/havivha/Nand2Tetris/blob/master/05/Memory.hdl)
 [Computer](https://github.com/havivha/Nand2Tetris/blob/master/05/Computer.hdl)
