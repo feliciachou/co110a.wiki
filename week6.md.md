@@ -6,18 +6,16 @@ CHIP RAM64 {
 
     PARTS:
     // Put your code here:
-    DMux8Way(in=load, sel=address[0..2], a=aload,b=bload,c=cload,d=dload,e=eload,f=fload,g=gload,h=hload);
-
-    RAM8(in=in, load=aload, address=address[3..5], out=aout);
-    RAM8(in=in, load=bload, address=address[3..5], out=bout);
-    RAM8(in=in, load=cload, address=address[3..5], out=cout);
-    RAM8(in=in, load=dload, address=address[3..5], out=dout);
-    RAM8(in=in, load=eload, address=address[3..5], out=eout);
-    RAM8(in=in, load=fload, address=address[3..5], out=fout);
-    RAM8(in=in, load=gload, address=address[3..5], out=gout);
-    RAM8(in=in, load=hload, address=address[3..5], out=hout);
-    
-    Mux8Way16(a=aout, b=bout, c=cout, d=dout, e=eout, f=fout, g=gout, h=hout, sel=address[0..2], out=out);
+    DMux8Way(in=load, sel=address[3..5], a=dA, b=dB, c=dC, d=dD, e=dE, f=dF, g=dG, h=dH);
+    RAM8(in=in, load=la, address=address[0..2], out=RAMa);
+    RAM8(in=in, load=lb, address=address[0..2], out=RAMb);
+    RAM8(in=in, load=lc, address=address[0..2], out=RAMc);
+    RAM8(in=in, load=ld, address=address[0..2], out=RAMd);
+    RAM8(in=in, load=le, address=address[0..2], out=RAMe);
+    RAM8(in=in, load=lf, address=address[0..2], out=RAMf);
+    RAM8(in=in, load=lg, address=address[0..2], out=RAMg);
+    RAM8(in=in, load=lh, address=address[0..2], out=RAMh);
+    Mux8Way16(a=RAMa, b=RAMb, c=RAMc, d=RAMd, e=RAMe, f=RAMf, g=RAMg, h=RAMh, sel=address[3..5], out=out);
 }
 ```
 
@@ -30,19 +28,16 @@ CHIP RAM512 {
     PARTS:
     // Put your code here:
 
-    DMux8Way(in=load, sel=address[0..2], a=aload,b=bload,c=cload,d=dload,e=eload,f=fload,g=gload,h=hload);
-
-    RAM64(in=in, load=aload, address=address[3..8], out=aout);
-    RAM64(in=in, load=bload, address=address[3..8], out=bout);
-    RAM64(in=in, load=cload, address=address[3..8], out=cout);
-    RAM64(in=in, load=dload, address=address[3..8], out=dout);
-    RAM64(in=in, load=eload, address=address[3..8], out=eout);
-    RAM64(in=in, load=fload, address=address[3..8], out=fout);
-    RAM64(in=in, load=gload, address=address[3..8], out=gout);
-    RAM64(in=in, load=hload, address=address[3..8], out=hout);
-    
-    Mux8Way16(a=aout, b=bout, c=cout, d=dout, e=eout, f=fout, g=gout, h=hout, sel=address[0..2], out=out);
-
+    DMux8Way(in=load, sel=address[6..8], a=dA, b=dB, c=dC, d=dD, e=dE, f=dF, g=dG, h=dH);
+    RAM64(in=in, load=dA, address=address[0..5], out=RAMa);
+    RAM64(in=in, load=dB, address=address[0..5], out=RAMb);
+    RAM64(in=in, load=dC, address=address[0..5], out=RAMc);
+    RAM64(in=in, load=dD, address=address[0..5], out=RAMd);
+    RAM64(in=in, load=dE, address=address[0..5], out=RAMe);
+    RAM64(in=in, load=dF, address=address[0..5], out=RAMf);
+    RAM64(in=in, load=dG, address=address[0..5], out=RAMg);
+    RAM64(in=in, load=dH, address=address[0..5], out=RAMh);
+    Mux8Way16(a=RAMa, b=RAMb, c=RAMc, d=RAMd, e=RAMe, f=RAMf, g=RAMg, h=RAMh, sel=address[6..8], out=out);
 }
 ```
 
@@ -54,16 +49,16 @@ CHIP RAM4K {
 
     PARTS:
     // Put your code here:
-    DMux8Way(in=load, sel=address[0..2], a=aload,b=bload,c=cload,d=dload,e=eload,f=fload,g=gload,h=hload);
-    RAM512(in=in, load=aload, address=address[3..11], out=aout);
-    RAM512(in=in, load=bload, address=address[3..11], out=bout);
-    RAM512(in=in, load=cload, address=address[3..11], out=cout);
-    RAM512(in=in, load=dload, address=address[3..11], out=dout);
-    RAM512(in=in, load=eload, address=address[3..11], out=eout);
-    RAM512(in=in, load=fload, address=address[3..11], out=fout);
-    RAM512(in=in, load=gload, address=address[3..11], out=gout);
-    RAM512(in=in, load=hload, address=address[3..11], out=hout);
-    Mux8Way16(a=aout, b=bout, c=cout, d=dout, e=eout, f=fout, g=gout, h=hout, sel=address[0..2], out=out);
+    DMux8Way(in=load, sel=address[9..11], a=dA, b=dB, c=dC, d=dD, e=dE, f=dF, g=dG, h=dH);
+    RAM512(in=in, load=dA, address=address[0..8], out=RAMa);
+    RAM512(in=in, load=dB, address=address[0..8], out=RAMb);
+    RAM512(in=in, load=dC, address=address[0..8], out=RAMc);
+    RAM512(in=in, load=dD, address=address[0..8], out=RAMd);
+    RAM512(in=in, load=dE, address=address[0..8], out=RAMe);
+    RAM512(in=in, load=dF, address=address[0..8], out=RAMf);
+    RAM512(in=in, load=dG, address=address[0..8], out=RAMg);
+    RAM512(in=in, load=dH, address=address[0..8], out=RAMh);
+    Mux8Way16(a=RAMa, b=RAMb, c=RAMc, d=RAMd, e=RAMe, f=RAMf, g=RAMg, h=RAMh, sel=address[9..11], out=out);
 }
 ```
 
@@ -75,12 +70,12 @@ CHIP RAM16K {
 
     PARTS:
     // Put your code here:
-    DMux4Way(in=load, sel=address[0..1], a=aload,b=bload,c=cload,d=dload);
-    RAM4K(in=in, load=aload, address=address[2..13], out=aout);
-    RAM4K(in=in, load=bload, address=address[2..13], out=bout);
-    RAM4K(in=in, load=cload, address=address[2..13], out=cout);
-    RAM4K(in=in, load=dload, address=address[2..13], out=dout);
-    Mux4Way16(a=aout, b=bout, c=cout, d=dout, sel=address[0..1], out=out);
+    DMux4Way(in=load, sel=address[12..13], a=dA, b=dB, c=dC, d=dD);
+    RAM4K(in=in, load=dA, address=address[0..11], out=RAMa);
+    RAM4K(in=in, load=dB, address=address[0..11], out=RAMb);
+    RAM4K(in=in, load=dC, address=address[0..11], out=RAMc);
+    RAM4K(in=in, load=dD, address=address[0..11], out=RAMd);
+    Mux4Way16(a=RAMa, b=RAMb, c=RAMc, d=RAMd, sel=address[12..13], out=out);
 }
 ```
 ![](https://nand2tetris-hdl.github.io/img/ram16k.png)
@@ -92,12 +87,11 @@ CHIP PC {
 
     PARTS:
     // Put your code here:
-    Register(in=ifInc, load=true, out=o, out=out);
-    Inc16(in=o, out=oInc);
-    
-    Mux16(a=ifReset, b=in,    sel=load,  out=ifLoad);
-    Mux16(a=ifLoad, b=false,  sel=reset, out=ifInc);
-    Mux16(a=o,   b=oInc,  sel=inc,   out=ifReset);
+    Inc16(in=oo,out=incd);
+    Mux16(a=oo,b=incd,sel=inc,out=o);
+    Mux16(a=o,b=in,sel=load,out=uu);
+    Mux16(a=uu,b[0..15]=false,sel=reset,out=this);
+    Register(in=this,load=true,out=out,out=oo);
 }
 ```
 ![](https://nand2tetris-hdl.github.io/img/pc.png)
