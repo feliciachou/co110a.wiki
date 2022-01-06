@@ -34,5 +34,5 @@
 ```
 ![](https://media.cheggcdn.com/media%2F224%2F224154c9-45b7-4a5f-bad4-e16a38b39228%2FphptGO6GE.png)
 
-source code :
+source code as reference:
 [CPU](https://youtu.be/qqPlV6bbUBM)
