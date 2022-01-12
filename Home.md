@@ -8,6 +8,6 @@
  * ### [week7](week7.md)
  * ### [week8](week8.md)
  * ### [week9](week9.md) 
- * ### [final report](NandGate.md)
+ * ### [final report](final.md)
  * ### [平時小作業](平時小作業.md)
  * ### [bonus point](bonus.md)
