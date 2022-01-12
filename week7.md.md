@@ -53,8 +53,6 @@ D=M
 @3	
 M=D	
 
-
-(LOOP)
 @1	
 D=M	
 
@@ -68,8 +66,6 @@ D=M
 @LOOP	
 D;JGT	
 
-
-(END)
 @END
 0;JMP	
 
