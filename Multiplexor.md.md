@@ -16,4 +16,4 @@ A demultiplexor (figure 1.9) performs the opposite function of a multiplexor: It
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023531.png)  
 ![](https://nand2tetris-hdl.github.io/img/dmux.png)  
 [DMUXGate](https://github.com/feliciachou/co110a/wiki/week1.md#dmux-gate)
-[MUX](https://nand2tetris-hdl.github.io/#mux)  
+[DMUX](https://nand2tetris-hdl.github.io/#dmux)  
