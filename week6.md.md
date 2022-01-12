@@ -97,6 +97,6 @@ CHIP PC {
 ```
 ![](https://nand2tetris-hdl.github.io/img/pc.png)
 
-source code as reference:
+reference code for :
 [RAM](https://github.com/NubletZ/co109a/tree/master/HW/6)
 [PC](https://people.duke.edu/~nts9/logicgates/PC.hdl)
