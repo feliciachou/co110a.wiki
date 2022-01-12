@@ -5,7 +5,7 @@ The single-input Not gate, also known as ‘‘converter,’’ converts its inp
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20015442.png)
 
 A NOT produces complement of the input. It can have only one input, tie the inputs of a NAND gate together. Now it will work as a NOT gate. Its output is :
-Y = (A.A)’\n
+Y = (A.A)’  
 Y = (A)’
 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20015551.png)
@@ -22,7 +22,7 @@ The And function returns 1 when both its inputs are 1, and 0 otherwise. The gate
 
 A NAND produces complement of AND gate. So, if the output of a NAND gate is inverted, overall output will be that of an AND gate.
 
-Y = ((A.B)’)’
+Y = ((A.B)’)’  
 Y = (A.B)
 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20020053.png)
