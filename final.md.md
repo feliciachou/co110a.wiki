@@ -3,5 +3,5 @@
 * [Basic  Logic Gates](BasicLogicGates.md)
 * [Multi-Bit Versions of Basic Gates](Multi-BitVersionsofBasicGates.md)
 * [Multi-Way Versions of Basic Gates](Multi-WayVersionsofBasicGates.md)
-* []()
-* []()
+* [Adders](Adders.md)
+* [ALU](ALU.md)
