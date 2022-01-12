@@ -17,6 +17,6 @@ CPU(inM=memOut, instruction=instruction, reset=reset, outM=outM, writeM=writeM, 
 Memory(in=outM, load=writeM, address=addressM, out=memOut);
 ```
 ![](https://zhangruochi.com/Computer-Architecture/2019/06/03/9.png)
-source code:
+reference code for :
 [Memory](https://github.com/havivha/Nand2Tetris/blob/master/05/Memory.hdl)
 [Computer](https://github.com/havivha/Nand2Tetris/blob/master/05/Computer.hdl)
