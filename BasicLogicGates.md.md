@@ -1,4 +1,4 @@
-# Nand Gates as N0t Gate 
+# Nand Gates as Not Gate 
 #### NOT
 The single-input Not gate, also known as ‘‘converter,’’ converts its input from0 to 1 and vice versa. The gate API is as follows:
 
@@ -28,3 +28,20 @@ Y = (A.B)
 ![](https://blogger.googleusercontent.com/img/a/AVvXsEhoKURi479VCzSPbdvsHpDUS-FUvlJgSG0__dNgU_cosBTVer314bpNUTQtQSnnTO6fh4s8YujIxqKppr8uE6QBj5iITaUiBWghMsff5qSQw2EmP15o7jQOpvR3uEFRmK85VPq4XfaCMGGpSz6zmJeyCy6ypQEQUgstRizdJAy_K2SDLdYt2q69H2Dm=s580)
 
 [ANDGate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#and-gate)
+
+# Nand Gates as Or Gate 
+#### OR 
+
+The Or function returns 1 when at least one of its inputs is 1, and 0 otherwise. The gate API is as follows:
+
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20021751.png)
+
+From DeMorgan’s theorems:  
+(A.B)’ = A’ + B’  
+(A’.B’)’ = A’’ + B’’ = A + B  
+So, give the inverted inputs to a NAND gate, obtain OR operation at output.  
+
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20021811.png)
+![](https://blogger.googleusercontent.com/img/a/AVvXsEjtO2N-8ylsAQzHYr3sfYUcJ9fUdKcNf8Jj33KqyKYD40t9akpbT5l-ZnJ5FQATByuk7Od0QlbPC3ykILXfpSX9JT0q3eakBNcjMYLmzRAs95c20QQyRwUcQqys4t4ebBzFpAdk39r_X4bkCDUtMdmc0TccrrEeuTDpH1WExFLE1mGxsiqYLC7zRAiQ=s639)
+
+[ORGate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#or-gate)
