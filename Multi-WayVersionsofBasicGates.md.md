@@ -35,7 +35,7 @@ chip: A 4-way 16-bit multiplexor and an 8-way 16-bit multiplexor:
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20045021.png) 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20045030.png) 
 
-![](https://nand2tetris-hdl.github.io/img/dmux4.png)  
+![](https://nand2tetris-hdl.github.io/img/dmux4.png)
 ![](https://nand2tetris-hdl.github.io/img/dmux8.png)    
 [DMUX4Way16{HDL}](https://github.com/feliciachou/co110a/wiki/week2.md#dmux4way-gate)  
 [DMUX8Way16{HDL}](https://github.com/feliciachou/co110a/wiki/week2.md#dmux8way-gate)  
