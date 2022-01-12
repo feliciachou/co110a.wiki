@@ -1,33 +1,33 @@
 #FILL
 ```
-        @8192 //total repeat for changing the screen (n)
+        @8192 
 	D=A
 	@0
-	M=D //put n in RAM[0]
+	M=D 
 	@24576
 	D=M
 	@18
-	D;JNE //if detect keyboard input, jump to line * 18
-	@0 //else, start loop for white screen
-	D=M //current n
-	M=M-1 //next n value = current n - 1
+	D;JNE 
+	@0 
+	D=M 
+	M=M-1 
 	@0
-	D;JEQ //if n equal to zero, break the loop
+	D;JEQ 
 	@16383
-	A=D+A // go to RAM[16383 + n]
-	M=0 //set RAM[16383 + n] value into 0 (white screen)
+	A=D+A
+	M=0 
 	@8
-	0;JMP //repeat the loop
-	@0 //(line * 18) start loop for black screen
+	0;JMP 
+	@0 
 	D=M
 	M=M-1
 	@0
 	D;JEQ
 	@24576
-	A=A-D // go to RAM[24576 - n]
-	M=-1 //set RAM[24576 - n] value into -1 (black screen)
+	A=A-D 
+	M=-1 
 	@18
-	0;JMP //repeat the loop
+	0;JMP 
 ```
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202021-12-30%20211635.png)
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202021-12-30%20211620.png)
@@ -35,48 +35,48 @@
 
 #MULT
 ```
-@2	//GO TO FINAL ANSWER BOX
-M=0	//ZERO ANS BOX
+@2
+M=0	
 
 @0
 D=M
 @END
-D;JEQ	//IF ONE PRODUCT IS ZERO
+D;JEQ	
 
 @1
 D=M
 @END
-D;JEQ	//IF ONE PRODUCT IS ZERO
+D;JEQ	
 
-@0	//NOT NECESSARY
-D=M	//
-@3	//
-M=D	//ONLY TO KEEP THE NUMBERS BEING MUTLIPLED
+@0	
+D=M	
+@3	
+M=D	
 
 
 (LOOP)
-@1	//GET 2ND NUM
-D=M	//D HAS 2ND NUM
+@1	
+D=M	
 
-@2	//GO TO FINAL ANSWER BOX
-M=D+M	//RAM[2] NOW HAS 2ND NUMBER + ITS PREVIOUS VALUE
+@2	
+M=D+M	
 
-@3	//GET 1ST NUM
-M=M-1	//1ST NUM-1
+@3	
+M=M-1	
 
-D=M	//IDK WHY D NEEDS TO =M?
-@LOOP	//WHERE TO JUMP TO
-D;JGT	//JUMP		    (WHY CANT THIS BE M;JGT?)
+D=M	
+@LOOP	
+D;JGT	
 
 
 (END)
 @END
-0;JMP	//FOREVER LOOP
+0;JMP	
 
 ```
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202021-12-30%20213316.png)
 
 
-source code:
+reference code for :
 [fill](https://github.com/NubletZ/co109a/blob/master/HW/9/Fill.asm) 
 [mult](https://people.duke.edu/~nts9/asmtoml/Mult.asm)
