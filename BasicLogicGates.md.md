@@ -59,3 +59,7 @@ The output of a two input Ex-OR gate is shown by: Y = A’B + AB’. This can be
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20021854.png)
 
 [XORGate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#xor-gate)
+
+Source Code :  
+[BasicLogicGatesAPI's](https://b1391bd6-da3d-477d-8c01-38cdf774495a.filesusr.com/ugd/44046b_f2c9e41f0b204a34ab78be0ae4953128.pdf)
+[NandtoBasicLogicGates](http://vlabs.iitb.ac.in/vlabs-dev/labs/digital-electronics/experiments/realization-of-logic-functions-iitr/theory.html)
