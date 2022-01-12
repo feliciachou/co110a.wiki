@@ -17,21 +17,14 @@ An n-bit And gate applies the Boolean operation And to every one of the n bit-pa
 [AND16Gate{HDL}](https://github.com/feliciachou/co110a/wiki/week2.md#and16-gate)
 
 # Multi-Bit Or 
-#### OR16 
+#### OR16
 
-The Or function returns 1 when at least one of its inputs is 1, and 0 otherwise. The gate API is as follows:
+An n-bit Or gate applies the Boolean operation Or to every one of then bit-pairs arrayed in its two n-bit input buses:
 
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20021751.png)
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20032641.png)  
 
-From DeMorgan’s theorems:  
-(A.B)’ = A’ + B’  
-(A’.B’)’ = A’’ + B’’ = A + B  
-So, give the inverted inputs to a NAND gate, obtain OR operation at output.  
+[OR16Gate{HDL}](https://github.com/feliciachou/co110a/wiki/week2.md#or16-gate)
 
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20021811.png)
-![](https://blogger.googleusercontent.com/img/a/AVvXsEjtO2N-8ylsAQzHYr3sfYUcJ9fUdKcNf8Jj33KqyKYD40t9akpbT5l-ZnJ5FQATByuk7Od0QlbPC3ykILXfpSX9JT0q3eakBNcjMYLmzRAs95c20QQyRwUcQqys4t4ebBzFpAdk39r_X4bkCDUtMdmc0TccrrEeuTDpH1WExFLE1mGxsiqYLC7zRAiQ=s639)
-
-[ORGate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#or-gate)
 
 # Multi-Bit Multiplexor
 #### MUX16
