@@ -20,8 +20,7 @@ The And function returns 1 when both its inputs are 1, and 0 otherwise. The gate
 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20020038.png)
 
-A NAND produces complement of AND gate. So, if the output of a NAND gate is inverted, overall output will be that of an AND gate.
-
+A NAND produces complement of AND gate. So, if the output of a NAND gate is inverted, overall output will be that of an AND gate. Its output is :  
 Y = ((A.B)’)’  
 Y = (A.B)
 
