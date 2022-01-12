@@ -24,6 +24,7 @@ In fact, an AND gate is typically implemented as a NAND gate followed by an inve
 Likewise, an OR gate is typically implemented as a NOR gate followed by an inverter not the other way around!! 
 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20010524.png)
+
 And if you want to see the implementation of the NOR version you can click the link below in [ Nand Implementation ] 
 Resource data :
 [Nand2Tetris ](https://b1391bd6-da3d-477d-8c01-38cdf774495a.filesusr.com/ugd/44046b_f2c9e41f0b204a34ab78be0ae4953128.pdf)
