@@ -1,0 +1,1 @@
+https://github.com/feliciachou/co110a/wiki/week1.md#not-gate
