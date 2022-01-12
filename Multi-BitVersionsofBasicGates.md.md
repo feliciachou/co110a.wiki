@@ -28,13 +28,13 @@ An n-bit Or gate applies the Boolean operation Or to every one of then bit-pairs
 
 # Multi-Bit Multiplexor
 #### MUX16
-A multiplexor (figure 1.8) is a three-input gate that uses one of the inputs, called ‘‘selection bit,’’ to select and output one of the other two inputs, called ‘‘data bits.’’ Thus, a better name for this device might have been selector. The name multiplexor was adopted from communications systems, where similar devices are used to serialize (multiplex) several input signals over a single output wire.  
+An n-bit multiplexor is exactly the same as the binary multiplexor described in figure 1.8, except that the two inputs are each n-bit wide; the
+selector is a single bit.
 
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023446.png)
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023506.png)
-![](https://nand2tetris-hdl.github.io/img/mux.png)  
-[MUXGate](https://github.com/feliciachou/co110a/wiki/week1.md#mux-gate)
-[MUX](https://nand2tetris-hdl.github.io/#mux)  
+![](https://www.analog.com/-/media/analog/en/products/image/functional-block-diagrams/45450541mux16-fbl.gif?la=en&imgver=1&h=270&thn=1)
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20032655.png)
+[MUX16Gate](https://github.com/feliciachou/co110a/wiki/week2.md#mux16-gate)
+
 
 Source Code :  
 [BasicLogicGatesAPI's](https://b1391bd6-da3d-477d-8c01-38cdf774495a.filesusr.com/ugd/44046b_f2c9e41f0b204a34ab78be0ae4953128.pdf)
