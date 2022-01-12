@@ -3,7 +3,7 @@
 An n-way Or gate outputs 1 when at least one of its n bit inputs is 1,and 0 otherwise. Here is the 8-way variant of this gate:
 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20043829.png)  
-![](https://nand2tetris-hdl.github.io/img/or8.png)
+![](https://nand2tetris-hdl.github.io/img/or8.png)  
 [OR8Way{HDL}](https://github.com/feliciachou/co110a/wiki/week2.md#or8way-gate)
 [OR8Way](https://nand2tetris-hdl.github.io/#or8)
 
@@ -14,9 +14,9 @@ The computer platform that we develop in this book requires two variations of th
 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20043839.png) 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20043848.png) 
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20043900.png) 
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20043900.png)   
 ![](https://nand2tetris-hdl.github.io/img/mux4.png)
-![](https://nand2tetris-hdl.github.io/img/mux8.png)
+![](https://nand2tetris-hdl.github.io/img/mux8.png)  
 [MUX4Way16{HDL}](https://github.com/feliciachou/co110a/wiki/week2.md#mux4way16-gate)  
 [MUX8Way16{HDL}](https://github.com/feliciachou/co110a/wiki/week2.md#mux8way16-gate)  
 [Mux4Way](https://nand2tetris-hdl.github.io/#mux4)
