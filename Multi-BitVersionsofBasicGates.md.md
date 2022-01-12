@@ -3,11 +3,7 @@
 An n-bit Not gate applies the Boolean operation Not to every one of the bits in its n-bit input bus:
 
 ![](https://miro.medium.com/max/326/1*FN5Rizj2kzN54tAX88M_jA.jpeg)
-
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20015551.png)
-
 ![](https://nand2tetris-hdl.github.io/#not16)
-
 [NOTGate{HDL}](https://github.com/feliciachou/co110a/wiki/week2.md#not16-gate)
 
 # Multi-Bit And
