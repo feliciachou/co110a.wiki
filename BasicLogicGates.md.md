@@ -9,7 +9,8 @@ Y = (A.A)’
 Y = (A)’
 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20015551.png)
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.learnelectronicswithme.com%2F2021%2F10%2Fnandnor-implementations-implementing.html&psig=AOvVaw0CsCVbN1gHmlKiwNnof1TJ&ust=1642095851303000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCJiKgPPhrPUCFQAAAAAdAAAAABAP)
+![](https://blogger.googleusercontent.com/img/a/AVvXsEiQ-7M4x6Nvm1cczkltqIOjel9ozMHTq6ztuPQwbC-nV0p1BG3N_5nfVDRNLZvF3aRE_JHFbwo1gfscCQN6Lhj1sqRgxn9kkRK4oCV1iX2zG_elQDcQMCjNXkgTnAzMC6XZV0oCZfrbl1nVqrjJpW31hrFyX99-mpk7YLxpQItiDHNH315d9gvDcKqD=s381)
+
 [NOTGate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#not-gate)
 
 # Nand Gates as And Gate 
@@ -26,4 +27,5 @@ Y = (A.B)
 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20020053.png)
 ![](https://blogger.googleusercontent.com/img/a/AVvXsEhoKURi479VCzSPbdvsHpDUS-FUvlJgSG0__dNgU_cosBTVer314bpNUTQtQSnnTO6fh4s8YujIxqKppr8uE6QBj5iITaUiBWghMsff5qSQw2EmP15o7jQOpvR3uEFRmK85VPq4XfaCMGGpSz6zmJeyCy6ypQEQUgstRizdJAy_K2SDLdYt2q69H2Dm=s580)
+
 [ANDGate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#and-gate)
