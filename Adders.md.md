@@ -19,7 +19,7 @@ Now that we know how to add two bits, figure 2.3 presents a full-adder chip, des
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20051414.png)  
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20051430.png)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Full-adder.svg/550px-Full-adder.svg.png)  
-![](https://static.javatpoint.com/tutorial/digital-electronics/images/full-adder2.png)
+![](https://static.javatpoint.com/tutorial/digital-electronics/images/full-adder2.png)  
 [Full-Adder{HDL}](https://github.com/feliciachou/co110a/wiki/week3.md#full-adder)
 
 # Adder
