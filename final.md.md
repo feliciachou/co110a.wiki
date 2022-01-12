@@ -5,3 +5,8 @@
 * [Multi-Way Versions of Basic Gates](Multi-WayVersionsofBasicGates.md)
 * [Adders](Adders.md)
 * [ALU](ALU.md)
+* []()
+* []()
+* []()
+* []()
+* []()
