@@ -36,26 +36,6 @@ The Or function returns 1 when at least one of its inputs is 1, and 0 otherwise.
 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20021751.png)
 
-# Multiplexor
-#### MUX
-A multiplexor (figure 1.8) is a three-input gate that uses one of the inputs, called ‘‘selection bit,’’ to select and output one of the other two inputs, called ‘‘data bits.’’ Thus, a better name for this device might have been selector. The name multiplexor was adopted from communications systems, where similar devices are used to serialize (multiplex) several input signals over a single output wire.  
-
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023446.png)
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023506.png)
-![](https://nand2tetris-hdl.github.io/img/mux.png)  
-[MUXGate](https://github.com/feliciachou/co110a/wiki/week1.md#mux-gate)
-[MUX](https://nand2tetris-hdl.github.io/#mux)  
-
-# Demultiplexor
-#### DMUX
-A demultiplexor (figure 1.9) performs the opposite function of a multiplexor: It takes a single input and channels it to one of two possible outputs according to a selector bit that specifies which output to chose.
-
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023517.png)  
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023531.png)  
-![](https://nand2tetris-hdl.github.io/img/dmux.png)  
-[DMUXGate](https://github.com/feliciachou/co110a/wiki/week1.md#dmux-gate)
-[DMUX](https://nand2tetris-hdl.github.io/#dmux)  
-
 From DeMorgan’s theorems:  
 (A.B)’ = A’ + B’  
 (A’.B’)’ = A’’ + B’’ = A + B  
@@ -79,6 +59,26 @@ The output of a two input Ex-OR gate is shown by: Y = A’B + AB’. This can be
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20021854.png)
 
 [XORGate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#xor-gate)
+
+# Multiplexor
+#### MUX
+A multiplexor (figure 1.8) is a three-input gate that uses one of the inputs, called ‘‘selection bit,’’ to select and output one of the other two inputs, called ‘‘data bits.’’ Thus, a better name for this device might have been selector. The name multiplexor was adopted from communications systems, where similar devices are used to serialize (multiplex) several input signals over a single output wire.  
+
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023446.png)
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023506.png)
+![](https://nand2tetris-hdl.github.io/img/mux.png)  
+[MUXGate](https://github.com/feliciachou/co110a/wiki/week1.md#mux-gate)
+[MUX](https://nand2tetris-hdl.github.io/#mux)  
+
+# Demultiplexor
+#### DMUX
+A demultiplexor (figure 1.9) performs the opposite function of a multiplexor: It takes a single input and channels it to one of two possible outputs according to a selector bit that specifies which output to chose.
+
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023517.png)  
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023531.png)  
+![](https://nand2tetris-hdl.github.io/img/dmux.png)  
+[DMUXGate](https://github.com/feliciachou/co110a/wiki/week1.md#dmux-gate)
+[DMUX](https://nand2tetris-hdl.github.io/#dmux)  
 
 Source Code :  
 [BasicLogicGatesAPI's](https://b1391bd6-da3d-477d-8c01-38cdf774495a.filesusr.com/ugd/44046b_f2c9e41f0b204a34ab78be0ae4953128.pdf)
