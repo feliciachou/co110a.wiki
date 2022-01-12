@@ -11,3 +11,7 @@ We see that programming our ALU to compute a certain function fi(x,y) is done by
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20055121.png)  
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20055133.png)  
 ![](https://github.com/feliciachou/co110a/raw/master/pictures/ALU.jpg)
+
+Source Data : 
+[ALU {HDL}](https://github.com/feliciachou/co110a/wiki/week4.md#alu) 
+[ALU](https://b1391bd6-da3d-477d-8c01-38cdf774495a.filesusr.com/ugd/44046b_f0eaab042ba042dcb58f3e08b46bb4d7.pdf)
