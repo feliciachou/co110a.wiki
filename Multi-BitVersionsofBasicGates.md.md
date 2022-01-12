@@ -11,9 +11,8 @@ An n-bit Not gate applies the Boolean operation Not to every one of the bits in 
 
 An n-bit And gate applies the Boolean operation And to every one of the n bit-pairs arrayed in its two n-bit input buses:
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsongkeys.github.io%2Fposts%2Fnand2tetris%2F&psig=AOvVaw1jipvOUk04hoY_53cTIqxQ&ust=1642100383163000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCID-8OLyrPUCFQAAAAAdAAAAABAU)  
-
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20020030.png)  
+![](https://tvax3.sinaimg.cn/large/006tKfTcgy1fk8nzpv0olj30iy0ea0tc.jpg)  
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20032630.png)  
 
 [AND16Gate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#and16-gate)
 
