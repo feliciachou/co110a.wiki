@@ -29,6 +29,6 @@ And if you want to see the implementation of the NOR version you can click the l
 Resource data :
 [Nand2Tetris ](https://b1391bd6-da3d-477d-8c01-38cdf774495a.filesusr.com/ugd/44046b_f2c9e41f0b204a34ab78be0ae4953128.pdf)
 [NandGate ](http://hyperphysics.phy-astr.gsu.edu/hbase/Electronic/nand.html)
-[NandGate Operations](http://hyperphysics.phy-astr.gsu.edu/hbase/Electronic/nand.html#c4)
-[Nand Implementation](http://www.uop.edu.pk/ocontents/Lec-10-universal%20gates.pdf)
+[NandGateOperations](http://hyperphysics.phy-astr.gsu.edu/hbase/Electronic/nand.html#c4)
+[NandImplementation](http://www.uop.edu.pk/ocontents/Lec-10-universal%20gates.pdf)
 
