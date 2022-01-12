@@ -5,7 +5,7 @@ A multiplexor (figure 1.8) is a three-input gate that uses one of the inputs, ca
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023446.png)
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023506.png)
 ![](https://nand2tetris-hdl.github.io/img/mux.png)  
-[MUXGate](https://github.com/feliciachou/co110a/wiki/week1.md#mux-gate)    
+[MUXGate](https://github.com/feliciachou/co110a/wiki/week1.md#mux-gate)
 [MUX](https://nand2tetris-hdl.github.io/#mux)  
 
 # Demultiplexor
@@ -15,5 +15,5 @@ A demultiplexor (figure 1.9) performs the opposite function of a multiplexor: It
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023517.png)  
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023531.png)  
 ![](https://nand2tetris-hdl.github.io/img/dmux.png)  
-[DMUXGate](https://github.com/feliciachou/co110a/wiki/week1.md#dmux-gate)  
+[DMUXGate](https://github.com/feliciachou/co110a/wiki/week1.md#dmux-gate)
 [MUX](https://nand2tetris-hdl.github.io/#mux)  
