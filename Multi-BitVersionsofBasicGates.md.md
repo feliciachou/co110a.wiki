@@ -2,25 +2,20 @@
 #### NOT16
 An n-bit Not gate applies the Boolean operation Not to every one of the bits in its n-bit input bus:
 
-![](https://miro.medium.com/max/326/1*FN5Rizj2kzN54tAX88M_jA.jpeg)
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20032619.png)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsongkeys.github.io%2Fposts%2Fnand2tetris%2F&psig=AOvVaw1jipvOUk04hoY_53cTIqxQ&ust=1642100383163000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCID-8OLyrPUCFQAAAAAdAAAAABAU)  
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20032619.png)  
 [NOT16Gate{HDL}](https://github.com/feliciachou/co110a/wiki/week2.md#not16-gate)
 
 # Multi-Bit And
 #### AND16 
 
-The And function returns 1 when both its inputs are 1, and 0 otherwise. The gate API is as follows:
+An n-bit And gate applies the Boolean operation And to every one of the n bit-pairs arrayed in its two n-bit input buses:
 
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20020038.png)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsongkeys.github.io%2Fposts%2Fnand2tetris%2F&psig=AOvVaw1jipvOUk04hoY_53cTIqxQ&ust=1642100383163000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCID-8OLyrPUCFQAAAAAdAAAAABAU)
 
-A NAND produces complement of AND gate. So, if the output of a NAND gate is inverted, overall output will be that of an AND gate. Its output is :  
-Y = ((A.B)’)’  
-Y = (A.B)
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20020030.png)
 
-![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20020053.png)
-![](https://blogger.googleusercontent.com/img/a/AVvXsEhoKURi479VCzSPbdvsHpDUS-FUvlJgSG0__dNgU_cosBTVer314bpNUTQtQSnnTO6fh4s8YujIxqKppr8uE6QBj5iITaUiBWghMsff5qSQw2EmP15o7jQOpvR3uEFRmK85VPq4XfaCMGGpSz6zmJeyCy6ypQEQUgstRizdJAy_K2SDLdYt2q69H2Dm=s580)
-
-[ANDGate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#and-gate)
+[AND16Gate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#and16-gate)
 
 # Multi-Bit Or 
 #### OR16 
