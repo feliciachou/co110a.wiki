@@ -14,7 +14,7 @@ An n-bit And gate applies the Boolean operation And to every one of the n bit-pa
 ![](https://tvax3.sinaimg.cn/large/006tKfTcgy1fk8nzpv0olj30iy0ea0tc.jpg)  
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20032630.png)  
 
-[AND16Gate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#and16-gate)
+[AND16Gate{HDL}](https://github.com/feliciachou/co110a/wiki/week2.md#and16-gate)
 
 # Multi-Bit Or 
 #### OR16 
