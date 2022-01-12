@@ -4,4 +4,5 @@ A multiplexor (figure 1.8) is a three-input gate that uses one of the inputs, ca
 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023446.png)
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20023506.png)
-[MUX ](https://nand2tetris-hdl.github.io/#mux)
+![](https://nand2tetris-hdl.github.io/img/mux.png)  
+[MUX](https://nand2tetris-hdl.github.io/#mux)
