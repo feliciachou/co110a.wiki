@@ -45,3 +45,17 @@ So, give the inverted inputs to a NAND gate, obtain OR operation at output.
 ![](https://blogger.googleusercontent.com/img/a/AVvXsEjtO2N-8ylsAQzHYr3sfYUcJ9fUdKcNf8Jj33KqyKYD40t9akpbT5l-ZnJ5FQATByuk7Od0QlbPC3ykILXfpSX9JT0q3eakBNcjMYLmzRAs95c20QQyRwUcQqys4t4ebBzFpAdk39r_X4bkCDUtMdmc0TccrrEeuTDpH1WExFLE1mGxsiqYLC7zRAiQ=s639)
 
 [ORGate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#or-gate)
+
+# Nand Gates as Xor Gate 
+#### XOR 
+
+The Xor function, also known as ‘‘exclusive or,’’ returns 1 when its two inputs have opposing values, and 0 otherwise. The gate API is as follows:
+
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20021828.png)
+
+The output of a two input Ex-OR gate is shown by: Y = A’B + AB’. This can be achieved with the logic diagram shown in the left side. 
+   
+![](http://vlabs.iitb.ac.in/vlabs-dev/labs/digital-electronics/experiments/realization-of-logic-functions-iitr/images/gate/ex1.PNG)
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20021854.png)
+
+[ORGate{HDL}](https://github.com/feliciachou/co110a/wiki/week1.md#xor-gate)
