@@ -4,7 +4,7 @@ The single-input Not gate, also known as ‘‘converter,’’ converts its inp
 
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20015442.png)
 
-A NOT produces complement of the input. It can have only one input, tie the inputs of a NAND gate together. Now it will work as a NOT gate. Its output is :
+A NOT produces complement of the input. It can have only one input, tie the inputs of a NAND gate together. Now it will work as a NOT gate. Its output is :  
 Y = (A.A)’  
 Y = (A)’
 
