@@ -11,6 +11,7 @@
 # 速度議題
 * [速度議題](速度議題.md)
 # RISC-V
+* [RISC-V](RISC-V.md)
 
 Source :  
 [CCCcourse/co11a](https://github.com/ccccourse/co110a)  
