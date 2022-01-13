@@ -2,4 +2,5 @@
 [sprintf()](https://www.geeksforgeeks.org/snprintf-c-library/)
 [assert()](https://www.tutorialspoint.com/c_standard_library/c_macro_assert.htm)
 
-Sorry , I dont do this part , the link above is the reference website for the code
+Sorry , I dont do this part , the link above is the reference website for the code explanation  
+Thank you
