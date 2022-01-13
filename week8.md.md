@@ -1,4 +1,4 @@
-#CPU
+# CPU
 
 ```
     Not(in=instruction[15],out=AIns);
