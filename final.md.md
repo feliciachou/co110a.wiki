@@ -9,6 +9,7 @@
 * [Machine Language](MachineLanguage.md)
 * [Computer Architecture](ComputerArchitecture.md)
 # 速度議題
+* [速度議題](速度議題.md)
 # RISC-V
 
 Source :  
