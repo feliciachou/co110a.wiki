@@ -10,7 +10,7 @@
  * ### [week9](week9.md) 
  * ### [final report](final.md)
  * ### [平時小作業](平時小作業.md)
- * ### [Report](Report.md)
+ * ### [Confession Report](Report.md)
  * ### [bonus point](bonus.md)
 
 THANK YOU 
