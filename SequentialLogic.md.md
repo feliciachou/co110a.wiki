@@ -60,5 +60,8 @@ Write: To write a new data value d into register number m, we put m in the addre
 [RAM4K {HDL}](https://github.com/feliciachou/co110a/wiki/week6.md#ram4k)
 
 ### RAM16K
+![](https://nand2tetris-hdl.github.io/img/ram16k.png)  
 [RAM16K](https://nand2tetris-hdl.github.io/#ram16K)
 [RAM16K {HDL}](https://github.com/feliciachou/co110a/wiki/week6.md#ram16k)
+
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20074549.png)
