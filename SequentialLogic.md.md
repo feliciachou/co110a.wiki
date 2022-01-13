@@ -19,8 +19,7 @@ The physical implementation of a DFF is an intricate task, and is based on conne
 ![](https://www.electrically4u.com/wp-content/uploads/2020/10/truth-table-of-D-flip-flop.png)  
 
 # Registers
-## Bit
-
+## Bit & Register
 A single-bit register, which we call Bit, or binary cell, is designed to store a single bit of information (0 or 1). The chip interface consists of an input pin that carries a data bit, a load pin that enables the cell for writes, and an output pin that emits the current state of the cell. The interface diagram and API of a binary cell are as follows:  
 ![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20074421.png)  
 The API of the Register chip is essentially the same, except that the input and outputpins are designed to handle multi-bit values:  
@@ -29,6 +28,26 @@ The Bit and Register chips have exactly the same read/write behavior:
 Read: To read the contents of a register, we simply probe its output.  
 Write: To write a new data value d into a register, we put d in the in input andassert (set to 1) the load input. In the next clock cycle, the register commits to the new data value, and its output starts emitting d.  
 ![](https://nand2tetris-hdl.github.io/img/bit.png)
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuhFfao3rG1PFE2cSuCCuO1ycDTsnFNvKHIPuKJjY5Rt4pFiwWKdkOUgz6XzLw2wLT61w&usqp=CAU)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuhFfao3rG1PFE2cSuCCuO1ycDTsnFNvKHIPuKJjY5Rt4pFiwWKdkOUgz6XzLw2wLT61w&usqp=CAU)  
 [Bit](https://nand2tetris-hdl.github.io/#bit)
 [Register](https://nand2tetris-hdl.github.io/#reg)
+[Bit {HDL}](https://github.com/feliciachou/co110a/wiki/week5.md#bit)
+[Register {HDL}](https://github.com/feliciachou/co110a/wiki/week5.md#register)
+
+# Memory
+## RAM 
+A direct-access memory unit, also called RAM, is an array of n w-bit registers, equipped with direct access circuitry. The number of registers (n) and the width of each register (w) are called the memory’s size and width, respectively. We will now set out to build a hierarchy of such memory devices, all 16 bits wide, but with varying sizes: RAM8, RAM64, RAM512, RAM4K, and RAM16K units. All these memory chips have precisely the same API, and thus we describe them in one parametric diagram:  
+![](https://github.com/feliciachou/co110a/blob/master/pictures/Screenshot%202022-01-13%20074457.png)  
+
+Read: To read the contents of register number m, we put m in the address input. The RAM’s direct-access logic will select register number m, which will then emit its output value to the RAM’s output pin. This is a combinational operation, independent of the clock.
+Write: To write a new data value d into register number m, we put m in the address input, d in the in input, and assert the load input bit. This causes the RAM’s direct-access logic to select register number m, and the load bit to enable it. In the next clock cycle, the selected register will commit to the new value (d), and the RAM’s output will start emitting it.
+
+### RAM8
+![](https://nand2tetris-hdl.github.io/img/ram8.png)  
+[RAM8](https://nand2tetris-hdl.github.io/#ram8)
+[RAM8 {HDL}](https://github.com/feliciachou/co110a/wiki/week5.md#ram8)
+
+### RAM8
+![](https://nand2tetris-hdl.github.io/img/ram64.png)  
+[RAM64](https://nand2tetris-hdl.github.io/#ram64)
+[RAM64 {HDL}](https://github.com/feliciachou/co110a/wiki/week5.md#ram64)
