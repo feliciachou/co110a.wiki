@@ -7,6 +7,5 @@
 * [ALU](ALU.md)
 * [Sequential Logic](SequentialLogic.md)
 * [Machine Language](MachineLanguage.md)
-* []()
-* []()
-* []()
+* [Computer Architecture](ComputerArchitecture.md)
+
